@@ -24,7 +24,7 @@ RATIO = 297 / 210      # A4 portrait
 # The keys used in index.html (<img src="img/pubs/<key>.jpg">)
 KEYS = [
     "scirep-2026", "scidata-2026", "mee-2026", "articulata-2025", "jeb-2025",
-    "ploscb-2023", "procb-2022", "arxiv-2026",
+    "ploscb-2023", "procb-2022", "dcase-2026",
     "zenodo-insectset459", "zenodo-insectset47-66", "zenodo-insectset32",
 ]
 

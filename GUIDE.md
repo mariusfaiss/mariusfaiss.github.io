@@ -264,7 +264,9 @@ under ~2–3 MB. MP4 is much smaller and nicer than a GIF for this.
 ## Publications
 
 Publications are in `index.html`, in the section `<section id="publications">`,
-grouped under `<h3>Papers</h3>`, `<h3>Preprints</h3>` and `<h3>Datasets</h3>`.
+grouped under `<h3>Papers</h3>` and `<h3>Datasets</h3>`. For a preprint, add an
+`<h3>Preprints</h3>` group with its own `<ol class="pubs">` between the two;
+when it is published, move the entry to Papers and remove the empty group.
 
 ### Add a publication
 
