@@ -1,7 +1,5 @@
 # mariusfaiss.github.io
-My personal website
-
-How to preview, publish, and add photos and publications: see [GUIDE.md](GUIDE.md).
+[mariusfaiss.github.io](https://mariusfaiss.github.io/)
 
 ## License
 
