@@ -387,7 +387,7 @@ a.cv-logo--text:hover { color: var(--accent); }
 .pubs .title { display: block; font-weight: 600; line-height: 1.35; }
 .pubs .authors { display: block; color: var(--ink-soft); font-size: 1rem; }
 .pubs .venue { display: block; font-style: italic; font-size: 1rem; }
-.pubs .links { display: flex; gap: 14px; margin-top: 0.3em; font-family: var(--mono); font-size: 0.75rem; }
+.pubs .links, .entries .what .links { display: flex; gap: 14px; margin-top: 0.3em; font-family: var(--mono); font-size: 0.75rem; }
 
 /* Footer */
 .sheet--footer {
